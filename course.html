@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course - Financial Learning</title>
+    <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+    <div class="course-container">
+        <!-- Navigation -->
+        <nav class="course-nav">
+            <a href="index.html" class="back-btn">← Back to Courses</a>
+            <h1 id="course-title">Loading Course...</h1>
+        </nav>
+
+        <!-- Course Content -->
+        <div class="course-content">
+            <div class="course-hero">
+                <div class="course-info">
+                    <span id="course-badge" class="course-badge"></span>
+                    <p id="course-description"></p>
+                    <div class="course-meta" id="course-meta"></div>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="course-progress"></div>
+                        </div>
+                        <span id="progress-text">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lessons List -->
+            <div class="lessons-section">
+                <h2>Course Lessons</h2>
+                <div id="lessons-list" class="lessons-list">
+                    <!-- Lessons will be dynamically added here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="course-data.js"></script>
+    <script src="course-loader.js"></script>
+   
+</body>
+</html>
